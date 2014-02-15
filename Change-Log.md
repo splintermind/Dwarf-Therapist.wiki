@@ -1,3 +1,18 @@
+### Version 21.2 Patch Notes
+
+***
+
+- fixed an issue with the migration wave descriptions
+- fixed a crash when reconnecting to dwarf fortress following a disconnect
+- updated the health groups to better differentiate between critical and minor wounds
+
+### Version 21.1 Patch Notes
+
+***
+
+- fix for one of the windows health offsets
+- fixes the amount of weapon/shield affection before naming
+
 ### Version 21.0 Patch Notes
 
 ***
