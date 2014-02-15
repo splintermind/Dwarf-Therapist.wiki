@@ -6,6 +6,8 @@
 - fixed a crash when reconnecting to dwarf fortress following a disconnect
 - updated the health groups to better differentiate between critical and minor wounds
 
+- fixes a crash issue on osx after the admin password prompt
+
 ### Version 21.1 Patch Notes
 
 ***
