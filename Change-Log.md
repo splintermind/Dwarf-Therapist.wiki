@@ -1,3 +1,31 @@
+### Version 21.6 Patch Notes
+
+***
+
+- fixed linux accents showing up as '?'
+
+### Version 21.5 Patch Notes
+
+***
+
+- added a special personality trait for detachment
+
+### Version 21.4 Patch Notes
+
+***
+
+- fix for items with missing/invalid materials
+- fix for old wounds on body parts which was causing a crash
+- updated the 'unknown' material name to a blank description instead
+
+### Version 21.3 Patch Notes
+
+***
+
+- updated linux build instructions
+- fixed a linux offset
+- small performance tweak for linux string operations
+
 ### Version 21.2 Patch Notes
 
 ***
