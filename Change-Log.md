@@ -1,3 +1,22 @@
+### Version 21.8 Patch Notes
+
+***
+
+- fixed typos in game_data, added missing value for a thought
+- fixed various item names and added translation support
+- fixed an issue where children/babies still showed in the preferences and thoughts dock when they had been hidden in the options
+- the thoughts dock can be searched by thought descriptions, rather than just by title
+- animals use adult/child/baby as their 'professions' if they're not war/hunt trained
+- the display name for adult animals is now the caste name
+- tweaked animals to always use a child or baby name before going to a generic placeholder name
+
+### Version 21.7 Patch Notes
+
+***
+
+- children and babies are now determined by their age relative to their caste's child/baby age specification, instead of relying on the profession name
+- age in months is now always calculated, since it's sometimes used for animal offspring
+
 ### Version 21.6 Patch Notes
 
 ***
