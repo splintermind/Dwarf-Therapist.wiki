@@ -6,6 +6,9 @@
 - updated the labor optimizer to use the new role calculations. this also has the benefit that the optimization plan priorities are now correctly enforced (ie. higher priority is always assigned jobs first)
 - gridview sorting now persists between all views with the same 'group by' set. for example every view grouped by caste will maintain the same sorting, every view grouped by migration wave a distinct sorting, etc.
 - role cells in the gridviews show the related labors and if they're active or pending a change. the related labor is determined by finding the labors associated with the role's skills.
+- attributes affected by syndromes will show a highlighted border around the cell, and a highlighted background in the dwarf detail pane
+-equipment wear borders will change opacity depending on how much wear the item has the equipment cells for ammo now group the quantities by quality and material
+-many small fixes to the way cells were drawn
 
 ### Version 21.8 Patch Notes
 
