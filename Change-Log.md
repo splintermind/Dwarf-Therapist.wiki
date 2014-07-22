@@ -3,7 +3,7 @@
 ***
 
 - adjusted preferences to even out roles with many preferences vs those with very few
- - conflicting traits and beliefs are now shown in the dwarf detail pane (highlighted in red) along with their full descriptions of the conflict
+- conflicting traits and beliefs are now shown in the dwarf detail pane (highlighted in red) along with their full descriptions of the conflict
 - fixed active squads not showing up
 - removed the background colors and used them for the text color in the dwarf details pane (rust, moodable skill, beliefs, goals) to prevent a rainbow atrocity
 - trait cells are now highlighted with a dynamic opacity border (darker means more conflicts) if they conflict with a cultural belief
