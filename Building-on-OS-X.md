@@ -16,11 +16,15 @@ Enter the directory and go!
 
 `$ make`
 
+This will take a few minutes.  If it completes without errors, congratulations!  If you have problems, I'm very sorry for your loss.  Report an issue, I guess?
+
+Next, build the DMG distribution.
+
 `$ cd osx`
 
 `$ bash ./makedist.sh`
 
-Now, there's a little silliness in the current DMG-building script, but nothing too terrible.  It's just got an extra ../ at the moment.  (August 10, 2014)  It's going to place your DMG in the directory 'dist' next to the Dwarf-Therapist directory.  So you should find it at...
+Now, there's a little silliness in the current DMG-building script, but nothing too terrible.  It's just got an extra ../ at the moment.  (As of August 10, 2014)  It's going to place the brand new, final release .DMG in the directory 'dist' _in the same directory as the Dwarf-Therapist source directory_.  So you should find it at...
 
 `$ cd ../../dist`
 
