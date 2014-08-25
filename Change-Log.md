@@ -19,6 +19,7 @@
 - fix for an edge case crash with roles when all attributes are hacked to approx. max level
 - fix for the default font (ShiroiKuma)
 - more optimizations and clean-up (Hello71)
+- OSX offsets for 40.07-40.09 (Fricy)
 
 ### Version 24.0 Patch Notes
 
