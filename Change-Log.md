@@ -19,6 +19,7 @@
 - fix for an edge case with roles when all attributes are hacked to approx. max level
 - fix for the default font (ShiroiKuma)
 - more optimizations and clean-up (Hello71)
+
 ### Version 24.0 Patch Notes
 
 ***
