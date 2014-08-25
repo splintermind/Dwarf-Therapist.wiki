@@ -1,3 +1,24 @@
+### Version 25.0 Patch Notes
+
+***
+
+- 40.10 win/linux layouts
+- added name_matches function for partial name matches in scripts
+- appended a count of how many units are currently displayed when scripts are active to the population text
+- added the final two useless, but missing labors to the 'full' view (alchemy and animal care)
+- added a new group by for 'total assigned skilled labors'
+- added more material placeholders in job descriptions
+- changed the script function for total_assigned_labors to include/exclude skill-less labors, as opposed to only hauling
+- changed the header columns to automatically adjust their size based on the text length
+- when testing new scripts errors will be reported now on the bottom of the window
+
+- fixed multiple issues with scripts where any optionl arguments were ignored (test your scripts!)
+- fixes an issue where it was necessary to restart after embarking to see the fortress name
+- fixes an issue where worlds with large amounts of historical figures wouldn't find vampires (among other things)
+- fixes OSX string writing (nicknames, custom professions, etc.)
+- fix for an edge case with roles when all attributes are hacked to approx. max level
+- fix for the default font (ShiroiKuma)
+- more optimizations and clean-up (Hello71)
 ### Version 24.0 Patch Notes
 
 ***
