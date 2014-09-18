@@ -15,6 +15,7 @@
 - added new preference groups for shearable, fishable creatures, millable, extract, crop plants
 - changed role ratings to display consistently and with a larger spread
 - changed the way body sizes are read to hopefully be more accurate
+- added retooled default roles (feelotraveller)
 - general cleanup, fixes and many back-end optimizations (Hello71)
 
 - fixed an issue with trait/belief conflicts not displaying properly
