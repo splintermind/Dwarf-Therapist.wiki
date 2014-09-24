@@ -1,3 +1,18 @@
+### Version 27.0 Patch Notes
+
+***
+
+- added a new information dock to show the same information as the cell tooltips
+- added a grid option to hide the various cell tooltips
+- added a new dock to show a summary of worn/missing equipment, with the option to show/hide material names
+- weapon columns and roles now support the specific foreign weapons for particular worldgens
+- updated the default role view to have the same order and colors as the full labors view
+
+- fixes a crash due to foreign weapon preferences
+- fixed an issue where custom views could be unintentionally removed
+- fixed memory-leaks, more back-end optimization (Hello71)
+- fixed manual launching (Hello71)
+
 ### Version 26.0 Patch Notes
 
 ***
