@@ -12,6 +12,7 @@
 - fixes an issue with rusted dabbling skills showing as legendary
 - fixed typos
 - fixes setting nicknames/professions (felliott)
+
 ### Version 31.0 Patch Notes
 
 ***
