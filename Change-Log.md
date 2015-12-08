@@ -1,3 +1,8 @@
+### Version 33.0 Patch Notes
+
+***
+- initial release for DF 42.x
+
 ### Version 32.0 Patch Notes
 
 ***
