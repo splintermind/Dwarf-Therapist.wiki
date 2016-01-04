@@ -1,3 +1,54 @@
+### Version 35.0 Patch Notes
+
+***
+- toggling labors at a group/set level works properly with filters
+- right clicking and toggling a set of labors, all selected units are affected
+- added support for multiple moodable skills
+- replaced the text for group by and filter with icons and tooltips
+- added icons to more of the right-click context menus
+- changed the filter label and dropdown to a single widget
+- added a scroll area to the option's tooltip tab to reduce the overall height of the options window
+- moved all the 'cheating' options to their own section in the general options tab
+
+- fixed many issues with jobs, activities and squad orders not displaying correctly
+- fixed labor/flag toggling when selecting all with CTRL-A when both a group and filter are active
+- fixed flag columns incorrectly toggling labors when clicking the group row's cells
+- fixed the right click squad menu on non-squads groups
+- fixed how moodable skills are determined (raw base level, not inc. xp to next level)
+- fixed some knowledge descriptions
+- OSX fix for crashing on first read (Numerius)
+
+### Version 34.0 Patch Notes
+
+***
+- update memory layouts for DF 42.04
+- fortress citizens/residents from other races should be visible and can have labors/squads assigned where applicable (ie. mercenaries can join squads and citizens can have labor toggled)
+- added musical/poetic/dance preferences
+- added new emotions
+- added new thoughts
+- added new jobs for activities, meeting and squad orders/training
+- added many new job icons and activity icons
+- added grouping by job type, and occupation
+- incoming migrants should show up, even if they're not on the map yet
+- added basic body part sorting for the equipment column
+- added message regarding caged animals to the butcher column
+- specific items and general item types should compare correctly for equipment
+- added 'chain' to armor names when applicable
+- added 'large' and 'small' prefixes to armor when applicable
+- added [S] to armor when applicable to indicate shaped
+- holding CTRL when using the information dock will prevent the text for updating
+
+- fixed an issue where some fortress positions weren't always loaded
+- fixed some unit preferences
+- fixed equipment columns sometimes showing multiple gloves/boots for specified items
+- fixed the useless warning about unknown column views
+- fixed the tooltip text color for weapon and equipment columns
+- fixed units not being reselected after committing
+- fixed cell colors not immediately updating after copying views
+- fixed attribute columns not showing values for children
+- fixed some edge case drawing issues with cells
+- fixed some material names/descriptions
+
 ### Version 33.0 Patch Notes
 
 ***
